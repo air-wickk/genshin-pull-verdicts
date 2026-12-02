@@ -1,46 +1,5 @@
 [
   {
-    "character": "Mitya",
-    "element": "Electro",
-    "weaponType": "Catalyst",
-    "bannerName": "Myriad Patterns Unfold",
-    "roleTags": [
-      "on-field DPS",
-      "support"
-    ],
-    "pairings": [
-      "Yae Miko",
-      "Wriothesley",
-      "Cyno",
-      "Qiqi"
-    ],
-    "tier": "T0",
-    "artShift": 0.025,
-    "startsAt": "2026-11-04T06:00:00+08:00",
-    "endsAt": "2026-11-24T17:59:00+08:00",
-    "startDate": "2026-11-04",
-    "endDate": "2026-11-24"
-  },
-  {
-    "character": "Furina",
-    "element": "Hydro",
-    "weaponType": "Sword",
-    "bannerName": "Chanson of Many Waters",
-    "roleTags": [
-      "off-field DPS"
-    ],
-    "pairings": [
-      "Neuvillette",
-      "Wriothesley",
-      "Mualani",
-      "Kamisato Ayato"
-    ],
-    "startsAt": "2026-11-04T06:00:00+08:00",
-    "endsAt": "2026-11-24T17:59:00+08:00",
-    "startDate": "2026-11-04",
-    "endDate": "2026-11-24"
-  },
-  {
     "character": "Zibai",
     "element": "Geo",
     "weaponType": "Sword",
