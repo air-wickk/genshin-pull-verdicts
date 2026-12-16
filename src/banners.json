@@ -1,43 +1,26 @@
 [
   {
-    "character": "Zibai",
-    "element": "Geo",
-    "weaponType": "Sword",
-    "bannerName": "Harmonious Abundance",
-    "roleTags": [
-      "on-field DPS"
-    ],
-    "pairings": [
-      "Linnea",
-      "Columbina",
-      "Illuga",
-      "Chiori"
-    ],
-    "startsAt": "2026-11-24T18:00:00+08:00",
-    "endsAt": "2026-12-15T14:59:00+08:00",
-    "startDate": "2026-11-24",
-    "endDate": "2026-12-15"
+    "character": "Anastasya",
+    "element": "Cryo",
+    "weaponType": "Bow",
+    "bannerName": "Darkest Night Turns to Dawn",
+    "roleTags": [],
+    "pairings": [],
+    "startsAt": "2026-12-16T06:00:00+08:00",
+    "endsAt": "2027-01-05T17:59:00+08:00",
+    "startDate": "2026-12-16",
+    "endDate": "2027-01-05"
   },
   {
-    "character": "Linnea",
-    "element": "Geo",
-    "weaponType": "Bow",
-    "bannerName": "Ya-hoho! Compendium",
-    "roleTags": [
-      "off-field DPS",
-      "support",
-      "healer"
-    ],
-    "pairings": [
-      "Zibai",
-      "Columbina",
-      "Illuga",
-      "Gorou"
-    ],
-    "artShift": -0.035,
-    "startsAt": "2026-11-24T18:00:00+08:00",
-    "endsAt": "2026-12-15T14:59:00+08:00",
-    "startDate": "2026-11-24",
-    "endDate": "2026-12-15"
+    "character": "Danica",
+    "element": "Electro",
+    "weaponType": "Claymore",
+    "bannerName": "In the Pale Star's Service",
+    "roleTags": [],
+    "pairings": [],
+    "startsAt": "2026-12-16T06:00:00+08:00",
+    "endsAt": "2027-01-05T17:59:00+08:00",
+    "startDate": "2026-12-16",
+    "endDate": "2027-01-05"
   }
 ]

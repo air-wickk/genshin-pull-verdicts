@@ -851,12 +851,26 @@
     "weaponType": "WEAPON_SWORD_ONE_HAND",
     "rarity": 5
   },
+  "10000147": {
+    "name": "Danica",
+    "element": "Electro",
+    "icon": "UI_AvatarIcon_Side_Danica",
+    "weaponType": "WEAPON_CLAYMORE",
+    "rarity": 5
+  },
   "10000148": {
     "name": "Alyosha",
     "element": "Electro",
     "icon": "UI_AvatarIcon_Side_Alyosha",
     "weaponType": "WEAPON_POLE",
     "rarity": 4
+  },
+  "10000149": {
+    "name": "Anastasya",
+    "element": "Cryo",
+    "icon": "UI_AvatarIcon_Side_Anastasya",
+    "weaponType": "WEAPON_BOW",
+    "rarity": 5
   },
   "10000150": {
     "name": "Odette",
